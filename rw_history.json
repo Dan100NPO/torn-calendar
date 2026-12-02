@@ -1,0 +1,458 @@
+{
+ "53302": {
+  "id": 53302,
+  "start": 1795730400,
+  "end": 1795771765,
+  "target": 15000,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 21824
+   },
+   {
+    "id": 40959,
+    "name": "EPIC Mafia",
+    "score": 6817
+   }
+  ]
+ },
+ "52775": {
+  "id": 52775,
+  "start": 1795298400,
+  "end": 1795418228,
+  "target": 15660,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 10140,
+    "name": "In Memory of the Fallen",
+    "score": 13785
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 29454
+   }
+  ]
+ },
+ "52347": {
+  "id": 52347,
+  "start": 1794571200,
+  "end": 1794870019,
+  "target": 2840,
+  "winner": 20514,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 2852
+   },
+   {
+    "id": 20514,
+    "name": "Gusti Mboten Sare",
+    "score": 5730
+   }
+  ]
+ },
+ "51872": {
+  "id": 51872,
+  "start": 1793991600,
+  "end": 1794265214,
+  "target": 8037,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 14971
+   },
+   {
+    "id": 41702,
+    "name": "Arcadia Rising",
+    "score": 6879
+   }
+  ]
+ },
+ "51424": {
+  "id": 51424,
+  "start": 1792864800,
+  "end": 1793307615,
+  "target": 0,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 63573
+   },
+   {
+    "id": 46666,
+    "name": "Fluffy Kittens",
+    "score": 63524
+   }
+  ]
+ },
+ "50616": {
+  "id": 50616,
+  "start": 1791637200,
+  "end": 1791681801,
+  "target": 14600,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 10507,
+    "name": "Ducks of Quacken",
+    "score": 1128
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 15732
+   }
+  ]
+ },
+ "50129": {
+  "id": 50129,
+  "start": 1791028800,
+  "end": 1791079956,
+  "target": 13800,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 10940,
+    "name": "Equinox",
+    "score": 5560
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 19361
+   }
+  ]
+ },
+ "49681": {
+  "id": 49681,
+  "start": 1790348400,
+  "end": 1790384550,
+  "target": 16100,
+  "winner": 28073,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 8
+   },
+   {
+    "id": 28073,
+    "name": "Shiny Horde Avian Team",
+    "score": 16111
+   }
+  ]
+ },
+ "49277": {
+  "id": 49277,
+  "start": 1789689600,
+  "end": 1790053214,
+  "target": 3696,
+  "winner": 9356,
+  "factions": [
+   {
+    "id": 9356,
+    "name": "SMTH - Party Animals",
+    "score": 11435
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 7574
+   }
+  ]
+ },
+ "48965": {
+  "id": 48965,
+  "start": 1789250400,
+  "end": 1789459207,
+  "target": 11700,
+  "winner": 13842,
+  "factions": [
+   {
+    "id": 13842,
+    "name": "Brazilian Unit",
+    "score": 19040
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 7291
+   }
+  ]
+ },
+ "48578": {
+  "id": 48578,
+  "start": 1788638400,
+  "end": 1788689318,
+  "target": 15800,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 11782,
+    "name": "Death  From  Above",
+    "score": 1307
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 17112
+   }
+  ]
+ },
+ "48134": {
+  "id": 48134,
+  "start": 1787824800,
+  "end": 1788098416,
+  "target": 7661,
+  "winner": 40334,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 6642
+   },
+   {
+    "id": 40334,
+    "name": "Sentinels",
+    "score": 14458
+   }
+  ]
+ },
+ "47685": {
+  "id": 47685,
+  "start": 1787414400,
+  "end": 1787454377,
+  "target": 17000,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 7227,
+    "name": "The Collective JTF",
+    "score": 1883
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 18899
+   }
+  ]
+ },
+ "47205": {
+  "id": 47205,
+  "start": 1786705200,
+  "end": 1786746241,
+  "target": 15000,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 17117
+   },
+   {
+    "id": 35840,
+    "name": "Baby Champers",
+    "score": 2113
+   }
+  ]
+ },
+ "46743": {
+  "id": 46743,
+  "start": 1786125600,
+  "end": 1786413619,
+  "target": 6450,
+  "winner": 8537,
+  "factions": [
+   {
+    "id": 8537,
+    "name": "NNGO",
+    "score": 13537
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 7024
+   }
+  ]
+ },
+ "46295": {
+  "id": 46295,
+  "start": 1785528000,
+  "end": 1785798018,
+  "target": 7872,
+  "winner": 231,
+  "factions": [
+   {
+    "id": 231,
+    "name": "Destructive Anomaly",
+    "score": 15527
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 7525
+   }
+  ]
+ },
+ "46168": {
+  "id": 46168,
+  "start": 1784930400,
+  "end": 1784964325,
+  "target": 17900,
+  "winner": 3241,
+  "factions": [
+   {
+    "id": 3241,
+    "name": "JFK",
+    "score": 17908
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 0
+   }
+  ]
+ },
+ "45715": {
+  "id": 45715,
+  "start": 1784203200,
+  "end": 1784512808,
+  "target": 4810,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 11316
+   },
+   {
+    "id": 24218,
+    "name": "Knights Radiant",
+    "score": 6505
+   }
+  ]
+ },
+ "45193": {
+  "id": 45193,
+  "start": 1783810800,
+  "end": 1783844762,
+  "target": 13200,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 7074,
+    "name": "The New Uprising",
+    "score": 1568
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 14779
+   }
+  ]
+ },
+ "44754": {
+  "id": 44754,
+  "start": 1783119600,
+  "end": 1783172568,
+  "target": 16600,
+  "winner": 10739,
+  "factions": [
+   {
+    "id": 10739,
+    "name": "The Next Level - Forge",
+    "score": 22618
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 6014
+   }
+  ]
+ },
+ "44476": {
+  "id": 44476,
+  "start": 1782493200,
+  "end": 1782521505,
+  "target": 14800,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 9047,
+    "name": "DarkHearts",
+    "score": 349
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 15153
+   }
+  ]
+ },
+ "44083": {
+  "id": 44083,
+  "start": 1781992800,
+  "end": 1782172820,
+  "target": 8906,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 13905
+   },
+   {
+    "id": 39549,
+    "name": "Good Guys",
+    "score": 4902
+   }
+  ]
+ },
+ "43511": {
+  "id": 43511,
+  "start": 1781355600,
+  "end": 1781571619,
+  "target": 6300,
+  "winner": 14581,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 10044
+   },
+   {
+    "id": 50428,
+    "name": "Blade Runners",
+    "score": 3663
+   }
+  ]
+ },
+ "43313": {
+  "id": 43313,
+  "start": 1780660800,
+  "end": 1780694161,
+  "target": 14600,
+  "winner": 8795,
+  "factions": [
+   {
+    "id": 8795,
+    "name": "The Brotherhood of Battle",
+    "score": 14666
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 59
+   }
+  ]
+ }
+}

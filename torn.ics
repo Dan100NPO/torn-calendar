@@ -1,0 +1,466 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Torn Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Torn
+X-WR-CALDESC:Torn official events + Happy Vegemites Ranked Wars
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:torn-events-awareness-awareness-week-2026@torn-calendar
+DTSTAMP:20260119T000000Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260126
+SUMMARY:Torn: Awareness Awareness Week
+DESCRIPTION:Event: Increased awareness for one week\nStarts Mon 19 Jan\, 11
+ :00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-weekend-road-trip-2026@torn-calendar
+DTSTAMP:20260131T120000Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260203
+SUMMARY:Torn: Weekend Road Trip
+DESCRIPTION:Event: Double racing points & racing skill\nStarts Sat 31 Jan\,
+  11:00PM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-valentine-s-day-2026@torn-calendar
+DTSTAMP:20260214T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:Torn: Valentine's Day
+DESCRIPTION:Event: Love Juice reduces the energy cost of attacking & revivi
+ ng\nStarts Sat 14 Feb\, 11:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-employee-appreciation-day-2026@torn-calendar
+DTSTAMP:20260305T120000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260308
+SUMMARY:Torn: Employee Appreciation Day
+DESCRIPTION:Event: Job points received tripled & training effects tripled\n
+ Starts Thu 5 Mar\, 11:00PM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-st-patrick-s-day-2026@torn-calendar
+DTSTAMP:20260317T000000Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Torn: St Patrick's Day
+DESCRIPTION:Event: Alcohol effects are doubled & Green Stout appears in cit
+ y\nStarts Tue 17 Mar\, 11:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-420-day-2026@torn-calendar
+DTSTAMP:20260420T000000Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:Torn: 420 Day
+DESCRIPTION:Event: Cannabis effects are tripled\nStarts Mon 20 Apr\, 10:00A
+ M Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-museum-day-2026@torn-calendar
+DTSTAMP:20260518T000000Z
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:Torn: Museum Day
+DESCRIPTION:Event: 10% bonus to museum point rewards\nStarts Mon 18 May\, 1
+ 0:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-world-blood-donor-day-2026@torn-calendar
+DTSTAMP:20260614T000000Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:Torn: World Blood Donor Day
+DESCRIPTION:Event: Life and cooldown penalties for drawing blood are halved
+ \nStarts Sun 14 Jun\, 10:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-world-population-day-2026@torn-calendar
+DTSTAMP:20260711T000000Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:Torn: World Population Day
+DESCRIPTION:Event: Level and weapon EXP gained while attacking is doubled\n
+ Starts Sat 11 Jul\, 10:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-world-tiger-day-2026@torn-calendar
+DTSTAMP:20260729T000000Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:Torn: World Tiger Day
+DESCRIPTION:Event: Hunting experience is increased by x5\nStarts Wed 29 Jul
+ \, 10:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-international-beer-day-2026@torn-calendar
+DTSTAMP:20260807T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:Torn: International Beer Day
+DESCRIPTION:Event: Beer items are five times more effective\nStarts Fri 7 A
+ ug\, 10:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-tourism-day-2026@torn-calendar
+DTSTAMP:20260927T000000Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Torn: Tourism Day
+DESCRIPTION:Event: Travel capacity doubled during this event\nStarts Sun 27
+  Sep\, 10:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-caffeinecon-2026-2026@torn-calendar
+DTSTAMP:20261015T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Torn: CaffeineCon 2026
+DESCRIPTION:Event: Energy drink effects are doubled\nStarts Thu 15 Oct\, 11
+ :00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-trick-or-treat-2026@torn-calendar
+DTSTAMP:20261025T000000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261102
+SUMMARY:Torn: Trick or Treat
+DESCRIPTION:Event: Dress up and attack others to fill your basket with trea
+ ts\nStarts Sun 25 Oct\, 11:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-world-diabetes-day-2026@torn-calendar
+DTSTAMP:20261114T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Torn: World Diabetes Day
+DESCRIPTION:Event: Candy effects are tripled\nStarts Sat 14 Nov\, 11:00AM M
+ elbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-black-friday-2026@torn-calendar
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Torn: Black Friday
+DESCRIPTION:Event: Torn's yearly dollar sale sees many bazaars listing good
+ s for $1\nStarts Fri 27 Nov\, 11:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-slash-wednesday-2026@torn-calendar
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Torn: Slash Wednesday
+DESCRIPTION:Event: Hospital times reduced by 75%\nStarts Wed 9 Dec\, 11:00A
+ M Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-torn-anniversary-2026@torn-calendar
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Torn: Torn Anniversary
+DESCRIPTION:Event: Torn turns 22 years old\nStarts Sun 15 Nov\, 11:00AM Mel
+ bourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-easter-egg-hunt-2026@torn-calendar
+DTSTAMP:20260402T000000Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260409
+SUMMARY:Torn: Easter Egg Hunt
+DESCRIPTION:Event: A variety of different Easter eggs will appear at random
+  throughout Torn. Pick them up to add them into your inventory\, then cons
+ ume them at your leisure to receive their powerful effects.\nStarts Thu 2 
+ Apr\, 11:00AM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-events-christmas-town-2026@torn-calendar
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270101
+SUMMARY:Torn: Christmas town
+DESCRIPTION:Event: Torn's very own festive theme park opens its doors to th
+ e public\, with citizens able to scour both official and player-created ma
+ ps to search for treasure and avoid traps!\nStarts Sat 19 Dec\, 11:00AM Me
+ lbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-competitions-elimination-2026@torn-calendar
+DTSTAMP:20260905T120000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260919
+SUMMARY:Torn: Elimination
+DESCRIPTION:Competition: Twelve teams enter. One team survives. Be prepared
+  to fight against friends and foes in this daily battle for survival which
+  sees teams players eliminated one by one until a victor is crowned\nStart
+ s Sat 5 Sep\, 10:00PM Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-53302@torn-calendar
+DTSTAMP:20261126T220000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:⚔️ RW vs EPIC Mafia (9:00am)
+DESCRIPTION:Won 21824 - 6817 vs EPIC Mafia. Started Fri 27 Nov 9:00am Melbo
+ urne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-52775@torn-calendar
+DTSTAMP:20261121T220000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:⚔️ RW vs In Memory of the Fallen (9:00am)
+DESCRIPTION:Won 29454 - 13785 vs In Memory of the Fallen. Started Sun 22 No
+ v 9:00am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-52347@torn-calendar
+DTSTAMP:20261113T120000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:⚔️ RW vs Gusti Mboten Sare (11:00pm)
+DESCRIPTION:Lost 2852 - 5730 vs Gusti Mboten Sare. Started Fri 13 Nov 11:00
+ pm Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-51872@torn-calendar
+DTSTAMP:20261106T190000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:⚔️ RW vs Arcadia Rising (6:00am)
+DESCRIPTION:Won 14971 - 6879 vs Arcadia Rising. Started Sat 07 Nov 6:00am M
+ elbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-51424@torn-calendar
+DTSTAMP:20261024T180000Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:⚔️ RW vs Fluffy Kittens (5:00am)
+DESCRIPTION:Won 63573 - 63524 vs Fluffy Kittens. Started Sun 25 Oct 5:00am 
+ Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-50616@torn-calendar
+DTSTAMP:20261010T130000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:⚔️ RW vs Ducks of Quacken (12:00am)
+DESCRIPTION:Won 15732 - 1128 vs Ducks of Quacken. Started Sun 11 Oct 12:00a
+ m Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-50129@torn-calendar
+DTSTAMP:20261003T120000Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:⚔️ RW vs Equinox (10:00pm)
+DESCRIPTION:Won 19361 - 5560 vs Equinox. Started Sat 03 Oct 10:00pm Melbour
+ ne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-49681@torn-calendar
+DTSTAMP:20260925T150000Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:⚔️ RW vs Shiny Horde Avian Team (1:00am)
+DESCRIPTION:Lost 8 - 16111 vs Shiny Horde Avian Team. Started Sat 26 Sep 1:
+ 00am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-49277@torn-calendar
+DTSTAMP:20260918T000000Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:⚔️ RW vs SMTH - Party Animals (10:00am)
+DESCRIPTION:Lost 7574 - 11435 vs SMTH - Party Animals. Started Fri 18 Sep 1
+ 0:00am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-48965@torn-calendar
+DTSTAMP:20260912T220000Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:⚔️ RW vs Brazilian Unit (8:00am)
+DESCRIPTION:Lost 7291 - 19040 vs Brazilian Unit. Started Sun 13 Sep 8:00am 
+ Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-48578@torn-calendar
+DTSTAMP:20260905T200000Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:⚔️ RW vs Death  From  Above (6:00am)
+DESCRIPTION:Won 17112 - 1307 vs Death  From  Above. Started Sun 06 Sep 6:00
+ am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-48134@torn-calendar
+DTSTAMP:20260827T100000Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:⚔️ RW vs Sentinels (8:00pm)
+DESCRIPTION:Lost 6642 - 14458 vs Sentinels. Started Thu 27 Aug 8:00pm Melbo
+ urne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-47685@torn-calendar
+DTSTAMP:20260822T160000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:⚔️ RW vs The Collective JTF (2:00am)
+DESCRIPTION:Won 18899 - 1883 vs The Collective JTF. Started Sun 23 Aug 2:00
+ am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-47205@torn-calendar
+DTSTAMP:20260814T110000Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:⚔️ RW vs Baby Champers (9:00pm)
+DESCRIPTION:Won 17117 - 2113 vs Baby Champers. Started Fri 14 Aug 9:00pm Me
+ lbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-46743@torn-calendar
+DTSTAMP:20260807T180000Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:⚔️ RW vs NNGO (4:00am)
+DESCRIPTION:Lost 7024 - 13537 vs NNGO. Started Sat 08 Aug 4:00am Melbourne 
+ time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-46295@torn-calendar
+DTSTAMP:20260731T200000Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:⚔️ RW vs Destructive Anomaly (6:00am)
+DESCRIPTION:Lost 7525 - 15527 vs Destructive Anomaly. Started Sat 01 Aug 6:
+ 00am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-46168@torn-calendar
+DTSTAMP:20260724T220000Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:⚔️ RW vs JFK (8:00am)
+DESCRIPTION:Lost 0 - 17908 vs JFK. Started Sat 25 Jul 8:00am Melbourne time
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-45715@torn-calendar
+DTSTAMP:20260716T120000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:⚔️ RW vs Knights Radiant (10:00pm)
+DESCRIPTION:Won 11316 - 6505 vs Knights Radiant. Started Thu 16 Jul 10:00pm
+  Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-45193@torn-calendar
+DTSTAMP:20260711T230000Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:⚔️ RW vs The New Uprising (9:00am)
+DESCRIPTION:Won 14779 - 1568 vs The New Uprising. Started Sun 12 Jul 9:00am
+  Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-44754@torn-calendar
+DTSTAMP:20260703T230000Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:⚔️ RW vs The Next Level - Forge (9:00am)
+DESCRIPTION:Lost 6014 - 22618 vs The Next Level - Forge. Started Sat 04 Jul
+  9:00am Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-44476@torn-calendar
+DTSTAMP:20260626T170000Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:⚔️ RW vs DarkHearts (3:00am)
+DESCRIPTION:Won 15153 - 349 vs DarkHearts. Started Sat 27 Jun 3:00am Melbou
+ rne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-44083@torn-calendar
+DTSTAMP:20260620T220000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:⚔️ RW vs Good Guys (8:00am)
+DESCRIPTION:Won 13905 - 4902 vs Good Guys. Started Sun 21 Jun 8:00am Melbou
+ rne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-43511@torn-calendar
+DTSTAMP:20260613T130000Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:⚔️ RW vs Blade Runners (11:00pm)
+DESCRIPTION:Won 10044 - 3663 vs Blade Runners. Started Sat 13 Jun 11:00pm M
+ elbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:torn-rw-43313@torn-calendar
+DTSTAMP:20260605T120000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:⚔️ RW vs The Brotherhood of Battle (10:00pm)
+DESCRIPTION:Lost 59 - 14666 vs The Brotherhood of Battle. Started Fri 05 Ju
+ n 10:00pm Melbourne time.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
