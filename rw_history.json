@@ -1,6 +1,27 @@
 {
+ "53742": {
+  "id": 53742,
+  "war_id": null,
+  "start": 1796385600,
+  "end": 0,
+  "target": 17900,
+  "winner": null,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 0
+   },
+   {
+    "id": 27902,
+    "name": "SMTH - Concord",
+    "score": 0
+   }
+  ]
+ },
  "53302": {
   "id": 53302,
+  "war_id": null,
   "start": 1795730400,
   "end": 1795771765,
   "target": 15000,
@@ -20,6 +41,7 @@
  },
  "52775": {
   "id": 52775,
+  "war_id": null,
   "start": 1795298400,
   "end": 1795418228,
   "target": 15660,
@@ -39,6 +61,7 @@
  },
  "52347": {
   "id": 52347,
+  "war_id": null,
   "start": 1794571200,
   "end": 1794870019,
   "target": 2840,
@@ -58,6 +81,7 @@
  },
  "51872": {
   "id": 51872,
+  "war_id": null,
   "start": 1793991600,
   "end": 1794265214,
   "target": 8037,
