@@ -3,19 +3,19 @@
   "id": 53742,
   "war_id": null,
   "start": 1796385600,
-  "end": 0,
+  "end": 1796455651,
   "target": 17900,
-  "winner": null,
+  "winner": 27902,
   "factions": [
    {
     "id": 14581,
     "name": "Happy Vegemites",
-    "score": 1342
+    "score": 2011
    },
    {
     "id": 27902,
     "name": "SMTH - Concord",
-    "score": 7622
+    "score": 19914
    }
   ]
  },
