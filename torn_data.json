@@ -237,24 +237,5 @@
    ]
   }
  ],
- "current_ranked": {
-  "id": 53742,
-  "war_id": 53742,
-  "start": 1796385600,
-  "end": 1796455651,
-  "target": 17900,
-  "winner": 27902,
-  "factions": [
-   {
-    "id": 14581,
-    "name": "Happy Vegemites",
-    "score": 2011
-   },
-   {
-    "id": 27902,
-    "name": "SMTH - Concord",
-    "score": 19914
-   }
-  ]
- }
+ "current_ranked": null
 }
