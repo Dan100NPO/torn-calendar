@@ -137,6 +137,26 @@
  },
  "rankedwars": [
   {
+   "id": 54272,
+   "war_id": null,
+   "start": 1797026400,
+   "end": 0,
+   "target": 7300,
+   "winner": null,
+   "factions": [
+    {
+     "id": 14581,
+     "name": "Happy Vegemites",
+     "score": 0
+    },
+    {
+     "id": 25857,
+     "name": "Road House",
+     "score": 0
+    }
+   ]
+  },
+  {
    "id": 53742,
    "war_id": null,
    "start": 1796385600,
@@ -215,27 +235,26 @@
      "score": 5730
     }
    ]
-  },
-  {
-   "id": 51872,
-   "war_id": null,
-   "start": 1793991600,
-   "end": 1794265214,
-   "target": 8037,
-   "winner": 14581,
-   "factions": [
-    {
-     "id": 14581,
-     "name": "Happy Vegemites",
-     "score": 14971
-    },
-    {
-     "id": 41702,
-     "name": "Arcadia Rising",
-     "score": 6879
-    }
-   ]
   }
  ],
- "current_ranked": null
+ "current_ranked": {
+  "id": 54272,
+  "war_id": 54272,
+  "start": 1797026400,
+  "end": null,
+  "target": 7300,
+  "winner": null,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 0
+   },
+   {
+    "id": 25857,
+    "name": "Road House",
+    "score": 0
+   }
+  ]
+ }
 }
