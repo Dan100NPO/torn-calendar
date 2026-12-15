@@ -3,9 +3,9 @@
   "id": 54272,
   "war_id": null,
   "start": 1797026400,
-  "end": 0,
-  "target": 4380,
-  "winner": null,
+  "end": 1797289211,
+  "target": 3650,
+  "winner": 25857,
   "factions": [
    {
     "id": 14581,
@@ -15,7 +15,7 @@
    {
     "id": 25857,
     "name": "Road House",
-    "score": 7406
+    "score": 7412
    }
   ]
  },
