@@ -1,4 +1,24 @@
 {
+ "54686": {
+  "id": 54686,
+  "war_id": null,
+  "start": 1797541200,
+  "end": 0,
+  "target": 14000,
+  "winner": null,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 0
+   },
+   {
+    "id": 41066,
+    "name": "Monarch Triumvirate",
+    "score": 0
+   }
+  ]
+ },
  "54272": {
   "id": 54272,
   "war_id": null,
@@ -54,7 +74,7 @@
    },
    {
     "id": 40959,
-    "name": "EPIC Mafia",
+    "name": "EPIC Kirb Mafia",
     "score": 6817
    }
   ]

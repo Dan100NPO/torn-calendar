@@ -137,6 +137,26 @@
  },
  "rankedwars": [
   {
+   "id": 54686,
+   "war_id": null,
+   "start": 1797541200,
+   "end": 0,
+   "target": 14000,
+   "winner": null,
+   "factions": [
+    {
+     "id": 14581,
+     "name": "Happy Vegemites",
+     "score": 0
+    },
+    {
+     "id": 41066,
+     "name": "Monarch Triumvirate",
+     "score": 0
+    }
+   ]
+  },
+  {
    "id": 54272,
    "war_id": null,
    "start": 1797026400,
@@ -191,7 +211,7 @@
     },
     {
      "id": 40959,
-     "name": "EPIC Mafia",
+     "name": "EPIC Kirb Mafia",
      "score": 6817
     }
    ]
@@ -215,45 +235,25 @@
      "score": 29454
     }
    ]
-  },
-  {
-   "id": 52347,
-   "war_id": null,
-   "start": 1794571200,
-   "end": 1794870019,
-   "target": 2840,
-   "winner": 20514,
-   "factions": [
-    {
-     "id": 14581,
-     "name": "Happy Vegemites",
-     "score": 2852
-    },
-    {
-     "id": 20514,
-     "name": "Gusti Mboten Sare",
-     "score": 5730
-    }
-   ]
   }
  ],
  "current_ranked": {
-  "id": 54272,
-  "war_id": 54272,
-  "start": 1797026400,
-  "end": 1797289211,
-  "target": 3650,
-  "winner": 25857,
+  "id": 54686,
+  "war_id": 54686,
+  "start": 1797541200,
+  "end": null,
+  "target": 14000,
+  "winner": null,
   "factions": [
    {
     "id": 14581,
     "name": "Happy Vegemites",
-    "score": 3723
+    "score": 0
    },
    {
-    "id": 25857,
-    "name": "Road House",
-    "score": 7412
+    "id": 41066,
+    "name": "Monarch Triumvirate",
+    "score": 0
    }
   ]
  }
