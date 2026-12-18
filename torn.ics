@@ -232,11 +232,6 @@ SUMMARY:⚔️ RW vs Monarch Triumvirate (8:00am)
 DESCRIPTION:Ranked War vs Monarch Triumvirate starts Fri 18 Dec at 8:00am M
  elbourne time. Target: 14000.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚔️ RW vs Monarch Triumvirate (8:00am)
-TRIGGER;VALUE=DATE-TIME:20261217T203000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:torn-rw-54272@torn-calendar
