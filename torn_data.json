@@ -237,24 +237,5 @@
    ]
   }
  ],
- "current_ranked": {
-  "id": 54686,
-  "war_id": 54686,
-  "start": 1797541200,
-  "end": 1797753607,
-  "target": 8960,
-  "winner": 41066,
-  "factions": [
-   {
-    "id": 14581,
-    "name": "Happy Vegemites",
-    "score": 5657
-   },
-   {
-    "id": 41066,
-    "name": "Monarch Triumvirate",
-    "score": 14633
-   }
-  ]
- }
+ "current_ranked": null
 }
