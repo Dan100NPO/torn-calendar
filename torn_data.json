@@ -137,6 +137,26 @@
  },
  "rankedwars": [
   {
+   "id": 54991,
+   "war_id": null,
+   "start": 1798236000,
+   "end": 0,
+   "target": 14900,
+   "winner": null,
+   "factions": [
+    {
+     "id": 9176,
+     "name": "The Iron Fist",
+     "score": 0
+    },
+    {
+     "id": 14581,
+     "name": "Happy Vegemites",
+     "score": 0
+    }
+   ]
+  },
+  {
    "id": 54686,
    "war_id": null,
    "start": 1797541200,
@@ -215,27 +235,26 @@
      "score": 6817
     }
    ]
-  },
-  {
-   "id": 52775,
-   "war_id": null,
-   "start": 1795298400,
-   "end": 1795418228,
-   "target": 15660,
-   "winner": 14581,
-   "factions": [
-    {
-     "id": 10140,
-     "name": "In Memory of the Fallen",
-     "score": 13785
-    },
-    {
-     "id": 14581,
-     "name": "Happy Vegemites",
-     "score": 29454
-    }
-   ]
   }
  ],
- "current_ranked": null
+ "current_ranked": {
+  "id": 54991,
+  "war_id": 54991,
+  "start": 1798236000,
+  "end": null,
+  "target": 14900,
+  "winner": null,
+  "factions": [
+   {
+    "id": 9176,
+    "name": "The Iron Fist",
+    "score": 0
+   },
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 0
+   }
+  ]
+ }
 }
