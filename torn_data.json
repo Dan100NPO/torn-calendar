@@ -237,24 +237,5 @@
    ]
   }
  ],
- "current_ranked": {
-  "id": 54991,
-  "war_id": 54991,
-  "start": 1798236000,
-  "end": 1798352118,
-  "target": 13559,
-  "winner": 9176,
-  "factions": [
-   {
-    "id": 9176,
-    "name": "The Iron Fist",
-    "score": 19614
-   },
-   {
-    "id": 14581,
-    "name": "Happy Vegemites",
-    "score": 6051
-   }
-  ]
- }
+ "current_ranked": null
 }
