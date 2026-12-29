@@ -137,6 +137,26 @@
  },
  "rankedwars": [
   {
+   "id": 55160,
+   "war_id": null,
+   "start": 1798750800,
+   "end": 0,
+   "target": 14800,
+   "winner": null,
+   "factions": [
+    {
+     "id": 14581,
+     "name": "Happy Vegemites",
+     "score": 0
+    },
+    {
+     "id": 21040,
+     "name": "Monarch Vanguard",
+     "score": 0
+    }
+   ]
+  },
+  {
    "id": 54991,
    "war_id": null,
    "start": 1798236000,
@@ -215,27 +235,26 @@
      "score": 19914
     }
    ]
-  },
-  {
-   "id": 53302,
-   "war_id": null,
-   "start": 1795730400,
-   "end": 1795771765,
-   "target": 15000,
-   "winner": 14581,
-   "factions": [
-    {
-     "id": 14581,
-     "name": "Happy Vegemites",
-     "score": 21824
-    },
-    {
-     "id": 40959,
-     "name": "EPIC Mafia",
-     "score": 6817
-    }
-   ]
   }
  ],
- "current_ranked": null
+ "current_ranked": {
+  "id": 55160,
+  "war_id": 55160,
+  "start": 1798750800,
+  "end": null,
+  "target": 14800,
+  "winner": null,
+  "factions": [
+   {
+    "id": 14581,
+    "name": "Happy Vegemites",
+    "score": 0
+   },
+   {
+    "id": 21040,
+    "name": "Monarch Vanguard",
+    "score": 0
+   }
+  ]
+ }
 }
