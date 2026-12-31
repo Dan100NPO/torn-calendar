@@ -232,11 +232,6 @@ SUMMARY:⚔️ RW vs Monarch Vanguard (8:00am)
 DESCRIPTION:Ranked War vs Monarch Vanguard starts Fri 01 Jan at 8:00am Melb
  ourne time. Target: 14800.
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚔️ RW vs Monarch Vanguard (8:00am)
-TRIGGER;VALUE=DATE-TIME:20261231T203000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:torn-rw-54991@torn-calendar
