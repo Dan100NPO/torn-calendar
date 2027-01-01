@@ -8,219 +8,219 @@ X-WR-CALDESC:Torn official events + Happy Vegemites Ranked Wars
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:torn-events-awareness-awareness-week-2026@torn-calendar
-DTSTAMP:20260119T000000Z
-DTSTART;VALUE=DATE:20260119
-DTEND;VALUE=DATE:20260126
+UID:torn-events-awareness-awareness-week-2027@torn-calendar
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270125
 SUMMARY:Torn: Awareness Awareness Week
-DESCRIPTION:Event: Increased awareness for one week\nStarts Mon 19 Jan\, 11
+DESCRIPTION:Event: Increased awareness for one week\nStarts Mon 18 Jan\, 11
  :00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-weekend-road-trip-2026@torn-calendar
-DTSTAMP:20260131T120000Z
-DTSTART;VALUE=DATE:20260131
-DTEND;VALUE=DATE:20260203
+UID:torn-events-weekend-road-trip-2027@torn-calendar
+DTSTAMP:20270206T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270209
 SUMMARY:Torn: Weekend Road Trip
-DESCRIPTION:Event: Double racing points & racing skill\nStarts Sat 31 Jan\,
-  11:00PM Melbourne time.
+DESCRIPTION:Event: Double racing points & racing skill\nStarts Sat 6 Feb\, 
+ 11:00PM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-valentine-s-day-2026@torn-calendar
-DTSTAMP:20260214T000000Z
-DTSTART;VALUE=DATE:20260214
-DTEND;VALUE=DATE:20260215
+UID:torn-events-valentine-s-day-2027@torn-calendar
+DTSTAMP:20270214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
 SUMMARY:Torn: Valentine's Day
 DESCRIPTION:Event: Love Juice reduces the energy cost of attacking & revivi
- ng\nStarts Sat 14 Feb\, 11:00AM Melbourne time.
+ ng\nStarts Sun 14 Feb\, 11:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-employee-appreciation-day-2026@torn-calendar
-DTSTAMP:20260305T120000Z
-DTSTART;VALUE=DATE:20260305
-DTEND;VALUE=DATE:20260308
+UID:torn-events-employee-appreciation-day-2027@torn-calendar
+DTSTAMP:20270304T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
 SUMMARY:Torn: Employee Appreciation Day
 DESCRIPTION:Event: Job points received tripled & training effects tripled\n
- Starts Thu 5 Mar\, 11:00PM Melbourne time.
+ Starts Thu 4 Mar\, 11:00PM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-st-patrick-s-day-2026@torn-calendar
-DTSTAMP:20260317T000000Z
-DTSTART;VALUE=DATE:20260317
-DTEND;VALUE=DATE:20260318
+UID:torn-events-st-patrick-s-day-2027@torn-calendar
+DTSTAMP:20270317T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
 SUMMARY:Torn: St Patrick's Day
 DESCRIPTION:Event: Alcohol effects are doubled & Green Stout appears in cit
- y\nStarts Tue 17 Mar\, 11:00AM Melbourne time.
+ y\nStarts Wed 17 Mar\, 11:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-420-day-2026@torn-calendar
-DTSTAMP:20260420T000000Z
-DTSTART;VALUE=DATE:20260420
-DTEND;VALUE=DATE:20260421
+UID:torn-events-420-day-2027@torn-calendar
+DTSTAMP:20270420T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
 SUMMARY:Torn: 420 Day
-DESCRIPTION:Event: Cannabis effects are tripled\nStarts Mon 20 Apr\, 10:00A
+DESCRIPTION:Event: Cannabis effects are tripled\nStarts Tue 20 Apr\, 10:00A
  M Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-museum-day-2026@torn-calendar
-DTSTAMP:20260518T000000Z
-DTSTART;VALUE=DATE:20260518
-DTEND;VALUE=DATE:20260519
+UID:torn-events-museum-day-2027@torn-calendar
+DTSTAMP:20270518T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
 SUMMARY:Torn: Museum Day
-DESCRIPTION:Event: 10% bonus to museum point rewards\nStarts Mon 18 May\, 1
+DESCRIPTION:Event: 10% bonus to museum point rewards\nStarts Tue 18 May\, 1
  0:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-world-blood-donor-day-2026@torn-calendar
-DTSTAMP:20260614T000000Z
-DTSTART;VALUE=DATE:20260614
-DTEND;VALUE=DATE:20260615
+UID:torn-events-world-blood-donor-day-2027@torn-calendar
+DTSTAMP:20270614T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
 SUMMARY:Torn: World Blood Donor Day
 DESCRIPTION:Event: Life and cooldown penalties for drawing blood are halved
- \nStarts Sun 14 Jun\, 10:00AM Melbourne time.
+ \nStarts Mon 14 Jun\, 10:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-world-population-day-2026@torn-calendar
-DTSTAMP:20260711T000000Z
-DTSTART;VALUE=DATE:20260711
-DTEND;VALUE=DATE:20260712
+UID:torn-events-world-population-day-2027@torn-calendar
+DTSTAMP:20270711T000000Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
 SUMMARY:Torn: World Population Day
 DESCRIPTION:Event: Level and weapon EXP gained while attacking is doubled\n
- Starts Sat 11 Jul\, 10:00AM Melbourne time.
+ Starts Sun 11 Jul\, 10:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-world-tiger-day-2026@torn-calendar
-DTSTAMP:20260729T000000Z
-DTSTART;VALUE=DATE:20260729
-DTEND;VALUE=DATE:20260730
+UID:torn-events-world-tiger-day-2027@torn-calendar
+DTSTAMP:20270729T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
 SUMMARY:Torn: World Tiger Day
-DESCRIPTION:Event: Hunting experience is increased by x5\nStarts Wed 29 Jul
+DESCRIPTION:Event: Hunting experience is increased by x5\nStarts Thu 29 Jul
  \, 10:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-international-beer-day-2026@torn-calendar
-DTSTAMP:20260807T000000Z
-DTSTART;VALUE=DATE:20260807
-DTEND;VALUE=DATE:20260808
+UID:torn-events-international-beer-day-2027@torn-calendar
+DTSTAMP:20270806T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
 SUMMARY:Torn: International Beer Day
-DESCRIPTION:Event: Beer items are five times more effective\nStarts Fri 7 A
+DESCRIPTION:Event: Beer items are five times more effective\nStarts Fri 6 A
  ug\, 10:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-tourism-day-2026@torn-calendar
-DTSTAMP:20260927T000000Z
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
+UID:torn-events-tourism-day-2027@torn-calendar
+DTSTAMP:20270927T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
 SUMMARY:Torn: Tourism Day
-DESCRIPTION:Event: Travel capacity doubled during this event\nStarts Sun 27
+DESCRIPTION:Event: Travel capacity doubled during this event\nStarts Mon 27
   Sep\, 10:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-caffeinecon-2026-2026@torn-calendar
-DTSTAMP:20261015T000000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:Torn: CaffeineCon 2026
-DESCRIPTION:Event: Energy drink effects are doubled\nStarts Thu 15 Oct\, 11
+UID:torn-events-caffeinecon-2027-2027@torn-calendar
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Torn: CaffeineCon 2027
+DESCRIPTION:Event: Energy drink effects are doubled\nStarts Fri 15 Oct\, 11
  :00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-trick-or-treat-2026@torn-calendar
-DTSTAMP:20261025T000000Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261102
+UID:torn-events-trick-or-treat-2027@torn-calendar
+DTSTAMP:20271025T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271102
 SUMMARY:Torn: Trick or Treat
 DESCRIPTION:Event: Dress up and attack others to fill your basket with trea
- ts\nStarts Sun 25 Oct\, 11:00AM Melbourne time.
+ ts\nStarts Mon 25 Oct\, 11:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-world-diabetes-day-2026@torn-calendar
-DTSTAMP:20261114T000000Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
+UID:torn-events-world-diabetes-day-2027@torn-calendar
+DTSTAMP:20271114T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
 SUMMARY:Torn: World Diabetes Day
-DESCRIPTION:Event: Candy effects are tripled\nStarts Sat 14 Nov\, 11:00AM M
+DESCRIPTION:Event: Candy effects are tripled\nStarts Sun 14 Nov\, 11:00AM M
  elbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-black-friday-2026@torn-calendar
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+UID:torn-events-black-friday-2027@torn-calendar
+DTSTAMP:20271126T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
 SUMMARY:Torn: Black Friday
 DESCRIPTION:Event: Torn's yearly dollar sale sees many bazaars listing good
- s for $1\nStarts Fri 27 Nov\, 11:00AM Melbourne time.
+ s for $1\nStarts Fri 26 Nov\, 11:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-slash-wednesday-2026@torn-calendar
-DTSTAMP:20261209T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+UID:torn-events-slash-wednesday-2027@torn-calendar
+DTSTAMP:20271208T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
 SUMMARY:Torn: Slash Wednesday
-DESCRIPTION:Event: Hospital times reduced by 75%\nStarts Wed 9 Dec\, 11:00A
+DESCRIPTION:Event: Hospital times reduced by 75%\nStarts Wed 8 Dec\, 11:00A
  M Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-torn-anniversary-2026@torn-calendar
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+UID:torn-events-torn-anniversary-2027@torn-calendar
+DTSTAMP:20271115T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
 SUMMARY:Torn: Torn Anniversary
-DESCRIPTION:Event: Torn turns 22 years old\nStarts Sun 15 Nov\, 11:00AM Mel
+DESCRIPTION:Event: Torn turns 23 years old\nStarts Mon 15 Nov\, 11:00AM Mel
  bourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-easter-egg-hunt-2026@torn-calendar
-DTSTAMP:20260402T000000Z
-DTSTART;VALUE=DATE:20260402
-DTEND;VALUE=DATE:20260409
+UID:torn-events-easter-egg-hunt-2027@torn-calendar
+DTSTAMP:20270325T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270401
 SUMMARY:Torn: Easter Egg Hunt
 DESCRIPTION:Event: A variety of different Easter eggs will appear at random
   throughout Torn. Pick them up to add them into your inventory\, then cons
- ume them at your leisure to receive their powerful effects.\nStarts Thu 2 
- Apr\, 11:00AM Melbourne time.
+ ume them at your leisure to receive their powerful effects.\nStarts Thu 25
+  Mar\, 11:00AM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-events-christmas-town-2026@torn-calendar
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20270101
+UID:torn-events-christmas-town-2027@torn-calendar
+DTSTAMP:20271219T000000Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20280101
 SUMMARY:Torn: Christmas town
 DESCRIPTION:Event: Torn's very own festive theme park opens its doors to th
  e public\, with citizens able to scour both official and player-created ma
- ps to search for treasure and avoid traps!\nStarts Sat 19 Dec\, 11:00AM Me
+ ps to search for treasure and avoid traps!\nStarts Sun 19 Dec\, 11:00AM Me
  lbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:torn-competitions-elimination-2026@torn-calendar
-DTSTAMP:20260905T120000Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260919
+UID:torn-competitions-elimination-2027@torn-calendar
+DTSTAMP:20270905T120000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270919
 SUMMARY:Torn: Elimination
 DESCRIPTION:Competition: Twelve teams enter. One team survives. Be prepared
   to fight against friends and foes in this daily battle for survival which
   sees teams players eliminated one by one until a victor is crowned\nStart
- s Sat 5 Sep\, 10:00PM Melbourne time.
+ s Sun 5 Sep\, 10:00PM Melbourne time.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

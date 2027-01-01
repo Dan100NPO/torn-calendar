@@ -8,130 +8,130 @@
    {
     "title": "Awareness Awareness Week",
     "description": "Increased awareness for one week",
-    "start": 1768780800,
-    "end": 1769385599
+    "start": 1800230400,
+    "end": 1800835199
    },
    {
     "title": "Weekend Road Trip",
     "description": "Double racing points & racing skill",
-    "start": 1769860800,
-    "end": 1770033599
+    "start": 1801915200,
+    "end": 1802087999
    },
    {
     "title": "Valentine's Day",
     "description": "Love Juice reduces the energy cost of attacking & reviving",
-    "start": 1771027200,
-    "end": 1771113599
+    "start": 1802563200,
+    "end": 1802649599
    },
    {
     "title": "Employee Appreciation Day",
     "description": "Job points received tripled & training effects tripled",
-    "start": 1772712000,
-    "end": 1772884799
+    "start": 1804161600,
+    "end": 1804334399
    },
    {
     "title": "St Patrick's Day",
     "description": "Alcohol effects are doubled & Green Stout appears in city",
-    "start": 1773705600,
-    "end": 1773791999
+    "start": 1805241600,
+    "end": 1805327999
    },
    {
     "title": "420 Day",
     "description": "Cannabis effects are tripled",
-    "start": 1776643200,
-    "end": 1776729599
+    "start": 1808179200,
+    "end": 1808265599
    },
    {
     "title": "Museum Day",
     "description": "10% bonus to museum point rewards",
-    "start": 1779062400,
-    "end": 1779148799
+    "start": 1810598400,
+    "end": 1810684799
    },
    {
     "title": "World Blood Donor Day",
     "description": "Life and cooldown penalties for drawing blood are halved",
-    "start": 1781395200,
-    "end": 1781481599
+    "start": 1812931200,
+    "end": 1813017599
    },
    {
     "title": "World Population Day",
     "description": "Level and weapon EXP gained while attacking is doubled",
-    "start": 1783728000,
-    "end": 1783814399
+    "start": 1815264000,
+    "end": 1815350399
    },
    {
     "title": "World Tiger Day",
     "description": "Hunting experience is increased by x5",
-    "start": 1785283200,
-    "end": 1785369599
+    "start": 1816819200,
+    "end": 1816905599
    },
    {
     "title": "International Beer Day",
     "description": "Beer items are five times more effective",
-    "start": 1786060800,
-    "end": 1786147199
+    "start": 1817510400,
+    "end": 1817596799
    },
    {
     "title": "Tourism Day",
     "description": "Travel capacity doubled during this event",
-    "start": 1790467200,
-    "end": 1790553599
+    "start": 1822003200,
+    "end": 1822089599
    },
    {
-    "title": "CaffeineCon 2026",
+    "title": "CaffeineCon 2027",
     "description": "Energy drink effects are doubled",
-    "start": 1792022400,
-    "end": 1792108799
+    "start": 1823558400,
+    "end": 1823644799
    },
    {
     "title": "Trick or Treat",
     "description": "Dress up and attack others to fill your basket with treats",
-    "start": 1792886400,
-    "end": 1793577599
+    "start": 1824422400,
+    "end": 1825113599
    },
    {
     "title": "World Diabetes Day",
     "description": "Candy effects are tripled",
-    "start": 1794614400,
-    "end": 1794700799
+    "start": 1826150400,
+    "end": 1826236799
    },
    {
     "title": "Black Friday",
     "description": "Torn's yearly dollar sale sees many bazaars listing goods for $1",
-    "start": 1795737600,
-    "end": 1795823999
+    "start": 1827187200,
+    "end": 1827273599
    },
    {
     "title": "Slash Wednesday",
     "description": "Hospital times reduced by 75%",
-    "start": 1796774400,
-    "end": 1796860799
+    "start": 1828224000,
+    "end": 1828310399
    },
    {
     "title": "Torn Anniversary",
-    "description": "Torn turns 22 years old",
-    "start": 1794700800,
-    "end": 1794787199
+    "description": "Torn turns 23 years old",
+    "start": 1826236800,
+    "end": 1826323199
    },
    {
     "title": "Easter Egg Hunt",
     "description": "A variety of different Easter eggs will appear at random throughout Torn. Pick them up to add them into your inventory, then consume them at your leisure to receive their powerful effects.",
-    "start": 1775088000,
-    "end": 1775692799
+    "start": 1805932800,
+    "end": 1806537599
    },
    {
     "title": "Christmas town",
     "description": "Torn's very own festive theme park opens its doors to the public, with citizens able to scour both official and player-created maps to search for treasure and avoid traps!",
-    "start": 1797638400,
-    "end": 1798761599
+    "start": 1829174400,
+    "end": 1830297599
    }
   ],
   "competitions": [
    {
     "title": "Elimination",
     "description": "Twelve teams enter. One team survives. Be prepared to fight against friends and foes in this daily battle for survival which sees teams players eliminated one by one until a victor is crowned",
-    "start": 1788609600,
-    "end": 1789732800
+    "start": 1820145600,
+    "end": 1821268800
    }
   ]
  },
@@ -147,12 +147,12 @@
     {
      "id": 14581,
      "name": "Happy Vegemites",
-     "score": 1397
+     "score": 5962
     },
     {
      "id": 21040,
      "name": "Monarch Vanguard",
-     "score": 3223
+     "score": 9764
     }
    ]
   },
@@ -248,12 +248,12 @@
    {
     "id": 14581,
     "name": "Happy Vegemites",
-    "score": 1397
+    "score": 5962
    },
    {
     "id": 21040,
     "name": "Monarch Vanguard",
-    "score": 3223
+    "score": 9764
    }
   ]
  }
