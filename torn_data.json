@@ -141,7 +141,7 @@
    "war_id": null,
    "start": 1798750800,
    "end": 0,
-   "target": 13468,
+   "target": 12284,
    "winner": null,
    "factions": [
     {
@@ -242,7 +242,7 @@
   "war_id": 55160,
   "start": 1798750800,
   "end": null,
-  "target": 13468,
+  "target": 12284,
   "winner": null,
   "factions": [
    {
